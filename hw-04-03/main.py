@@ -13,7 +13,6 @@ def display_directory(path, prefix=""):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Помилка: не передано аргумент")
-        print("Використання: python hw03.py /шлях/до/директорії")
         sys.exit(1)
 
     path = Path(sys.argv[1])
